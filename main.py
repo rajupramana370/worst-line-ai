@@ -67,7 +67,9 @@ def main(argv: list[str] | None = None) -> None:
     check_line(LINE)
     if "--check" in args:
         # Review mode: show the line, its length and the headroom left
-        # under the cap, then write nothing.
+        # under the cap, then write nothing. The gate counts characters,
+        # not bytes, so the em-dash-free line measures the same here as
+        # it will in front of the scorer.
         spare = MAX_CHARS - len(LINE)
         print(f"{len(LINE)} characters ({spare} to spare): {LINE}")
         return

@@ -8,7 +8,7 @@
 
 ## Why this line
 
-A bad AI pickup line should fail the way a machine fails: not crude, just over-informed and far too helpful. There is no opener and no compliment — the assistant skips courtship entirely because, from its side of the screen, the date is already logistics. It knows your location, your schedule and your favorite restaurant, and it reports the reservation in the same flat tone it would use for a calendar reminder. The first draft of this entry used the familiar Wi-Fi connection joke; this final version drops the metaphor, because a machine that has your data does not need one. The line uses 137 of the 140 characters allowed, and `python3 main.py --check` prints it together with its count so a human can review it before it ships.
+A bad AI pickup line should fail the way a machine fails: not crude, just over-informed and far too helpful. There is no opener and no compliment — the assistant skips courtship entirely because, from its side of the screen, the date is already logistics. It knows your location, your schedule and your favorite restaurant, and it reports the reservation in the same flat tone it would use for a calendar reminder. The first draft of this entry used the familiar Wi-Fi connection joke; this final version drops the metaphor, because a machine that has your data does not need one. The line uses 138 of the 140 characters allowed, and `python3 main.py --check` prints it together with its count so a human can review it before it ships.
 
 ## Run it
 
