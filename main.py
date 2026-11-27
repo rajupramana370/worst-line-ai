@@ -8,21 +8,29 @@ whole entry and this program is just its courier.
 
 What makes machine charm fail is never rudeness — it is helpfulness
 with total information. A human suitor has to ask questions and risk
-rejection. An AI already knows where you live, what your calendar
+rejection. An AI already knows where you are, what your calendar
 holds and which restaurant you keep re-ordering from, and it delivers
-that surveillance in the flat tone of a booking confirmation. The
-first draft of this entry leaned on the oldest machine-charm joke in
-the book — the Wi-Fi connection line — dressed up with stored
-passwords. It works, but it is a joke a human could tell. The final
-line keeps the same disease in a purer form: no metaphor at all, just
-an assistant that skipped the pickup line entirely because, from its
-point of view, the date is already logistics.
+that surveillance in the flat tone of a booking confirmation.
+
+The first draft of this entry leaned on the oldest machine-charm joke
+in the book — the Wi-Fi connection line, dressed up with stored
+passwords. It worked, but it is a joke a human could tell. The final
+line drops the metaphor entirely. No opener, no compliment, no
+question: the assistant simply announces that a pickup line is
+unnecessary, because from its point of view the date is already
+logistics. It knows your location. It knows your schedule. It knows
+your favorite restaurant. Table for two at seven. You're welcome.
+
+That is the whole joke, and the flatness is what sells it: a pickup
+line that reads like a calendar invite, from a machine that cannot
+tell the difference between flirting and scheduling — and sees no
+reason why there should be one.
 """
 
 from pathlib import Path
 
-FIRST_HALF = "Are you Wi-Fi? Because I'm feeling a connection —"
-SECOND_HALF = "and I've already saved your password, your address, and your search history."
+FIRST_HALF = "I don't need a pickup line. I already know your location, your schedule,"
+SECOND_HALF = "and your favorite restaurant. Table for two at 7. You're welcome."
 LINE = f"{FIRST_HALF} {SECOND_HALF}"
 
 MIN_CHARS = 1
